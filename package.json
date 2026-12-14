@@ -1,6 +1,7 @@
 {
   "name": "restore-link-card",
   "version": "3.0.4",
+  "private": true,
   "description": "A browser extension to restore OGP link cards on Twitter (X)",
   "keywords": [
     "extension",
@@ -17,13 +18,12 @@
     "url": "git+https://github.com/Robot-Inventor/restore-link-card.git"
   },
   "type": "module",
-  "main": "main.js",
   "scripts": {
     "build": "cross-env NODE_ENV=production rspack build",
     "watch": "cross-env NODE_ENV=development rspack build --watch",
     "format": "oxfmt --write .",
     "format:check": "oxfmt --check .",
-    "lint": "oxlint --type-check src script rspack.config.ts",
+    "lint": "knip && oxlint --type-check src script rspack.config.ts",
     "package": "bun ./script/package.ts",
     "version": "bun run build && git add ."
   },
@@ -38,6 +38,7 @@
     "chokidar": "^6.0.0",
     "cross-env": "^10.0.0",
     "fork-ts-checker-webpack-plugin": "^9.0.2",
+    "knip": "^6.56.0",
     "oxfmt": "^0.79.0",
     "oxlint": "^1.83.0",
     "twi-ext": "^1.0.0",
