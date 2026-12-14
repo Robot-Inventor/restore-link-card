@@ -11,7 +11,7 @@
         "@rspack/core": "^2.0.0",
         "@types/node": "^26.6.12",
         "@types/webextension-polyfill": "^0.12.6",
-        "async-query": "^3.0.0",
+        "async-query": "^3.0.6",
         "chokidar": "^6.0.1",
         "cross-env": "^10.0.0",
         "fork-ts-checker-webpack-plugin": "^9.0.2",
