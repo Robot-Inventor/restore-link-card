@@ -39,7 +39,7 @@
     "cross-env": "^10.0.0",
     "fork-ts-checker-webpack-plugin": "^9.0.2",
     "knip": "^6.56.0",
-    "oxfmt": "^0.82.0",
+    "oxfmt": "^0.83.0",
     "oxlint": "^1.83.0",
     "twi-ext": "^1.0.0",
     "web-ext": "^10.0.0",
