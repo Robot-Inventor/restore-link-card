@@ -4,7 +4,6 @@ import {
     LightningCssMinimizerRspackPlugin,
     SwcJsMinimizerRspackPlugin
 } from "@rspack/core";
-import ForkTsCheckerWebpackPlugin from "fork-ts-checker-webpack-plugin";
 import { defineConfig } from "@rspack/cli";
 import { exec } from "child_process";
 import { watch } from "chokidar";
@@ -145,8 +144,7 @@ const config = defineConfig({
                     to: "firefox/"
                 }
             ]
-        }),
-        new ForkTsCheckerWebpackPlugin()
+        })
     ]
 });
 /*oxlint-enable sort-keys*/
