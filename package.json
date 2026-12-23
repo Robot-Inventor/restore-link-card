@@ -39,7 +39,7 @@
     "cross-env": "^10.1.0",
     "knip": "^6.58.0",
     "oxfmt": "^0.83.0",
-    "oxlint": "^1.98.0",
+    "oxlint": "^1.99.0",
     "twi-ext": "^2.0.0",
     "web-ext": "^10.10.0",
     "webextension-polyfill": "^0.12.0"
